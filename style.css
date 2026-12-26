@@ -6,6 +6,7 @@ header img{width:36px;height:36px;border-radius:6px}header .n{font-weight:700;co
 a{color:#45ece2}a:focus-visible{outline:2px solid #fff;outline-offset:3px}
 h1{font-size:2rem;line-height:1.2;color:#fff;margin:1.2em 0 .5em;text-wrap:balance}h2{font-size:1.25rem;color:#fff;margin:2em 0 .4em}
 .hero{width:100%;height:auto;border-radius:10px;display:block}ul{padding-left:1.2em}li{margin:.3em 0}
-.t{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px;font-size:.95rem}th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #2a3947}th{color:#fff}
+.t{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:720px;font-size:.95rem}th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #2a3947}th{color:#fff}
 mark{background:#ffd76a;color:#201800;padding:0 .25em;border-radius:3px}.w{border:1px solid #45ece2;border-radius:8px;padding:2px 16px;margin:1.5em 0}
 footer{margin-top:4em;padding-top:20px;padding-bottom:40px;border-top:1px solid #2a3947;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.95rem}
+figure{margin:1.5em 0}figure img{width:100%;height:auto;border-radius:10px;display:block}figcaption{font-size:.9rem;color:#9fb0bf;margin-top:.4em}header a:not(.n){font-size:.95rem}
